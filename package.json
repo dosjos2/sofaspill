@@ -1,0 +1,16 @@
+{
+  "name": "sofaspill",
+  "version": "1.0.0",
+  "description": "Quiz for TV-en med mobilen som spillkontroller",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "qrcode-generator": "^2.0.4"
+  }
+}
